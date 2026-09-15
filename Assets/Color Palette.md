@@ -22,20 +22,6 @@ Targets:
 
 ## Core colors
 
-### Deep Navy
-
-Hex: `#17324D`
-
-Plain English: very dark navy.
-
-Use for:
-
-- Headings
-- Header backgrounds
-- Footer backgrounds
-- High-emphasis interface areas
-- Neutral navigation text when a darker structural color is preferred
-
 ### Open Door Green
 
 Hex: `#0B5D3B`
@@ -50,7 +36,7 @@ Use for:
 - Active states
 - Current page indicators
 - Brand accents
-- Links when links are not visually competing with navigation
+- Links
 
 ### Open Door Green Dark
 
@@ -63,6 +49,7 @@ Use for:
 - Hover states
 - Strong green text on pale backgrounds
 - High-contrast green accents
+- Dark branded backgrounds
 
 ### Warm White
 
@@ -156,9 +143,9 @@ Use sparingly. Muted text must still meet the contrast standard.
 
 ### Information
 
-Hex: `#17324D`
+Hex: `#3B3B3B`
 
-Plain English: very dark navy.
+Plain English: dark charcoal.
 
 ### Warning
 
@@ -178,30 +165,28 @@ Hex: `#0B5D3B`
 
 Plain English: rich forest green.
 
-## Blue and green rule
+## No-blue rule
 
-Open Door Design must not use blue and green together as the primary visual distinction between neighboring interface elements, navigation states, buttons, cards, banners, or important content areas.
+Blue and navy are not part of the Open Door Design interface system. This applies to headings, links, navigation, buttons, cards, banners, state indicators, backgrounds, borders, gradients, and decorative accents.
 
-This rule exists because a color pair can pass a contrast calculator and still create visual difficulty for users with common color vision differences. Passing contrast is required, but it is not enough.
+This rule removes ambiguity across projects and prevents a blue-and-green interface from reappearing through inherited browser styles, legacy tokens, copied components, or generated code.
 
 ## Link and navigation rule
 
-Blue is not part of the primary Open Door Design interface system.
-
 Rules:
 
-- Primary navigation must not use blue links.
-- Navigation should use dark neutral text, green current-page treatment, or another approved high-contrast pattern.
-- Body links should use Open Door Green with an underline.
-- Visited links may use a high-contrast purple when needed for browser convention, but that purple must not become a primary brand color.
+- Primary navigation must use approved neutral or green treatments.
+- Body links must use Open Door Green with an underline.
+- Visited links may use the approved high-contrast purple, but purple must not become a primary brand color.
 - Current page indicators must not rely on color alone. Use text treatment, background, border, weight, underline, or `aria-current` as appropriate.
+- Browser-default blue link styling must be explicitly overridden.
 
 ## Color use rules
 
 - Never rely on color alone.
 - Pair color with text, icons, borders, labels, spacing, font weight, underline, or structure.
 - Use one dominant color family within a single component or region.
-- Do not place blue links or blue state indicators directly within a green navigation or green branding system.
+- Do not use blue or navy interface colors.
 - Avoid low-contrast placeholder text.
 - Avoid colored text over images.
 - Do not use pale colored buttons with low-contrast text.

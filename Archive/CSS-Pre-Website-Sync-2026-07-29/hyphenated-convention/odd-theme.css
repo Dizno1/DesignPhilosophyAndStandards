@@ -1,5 +1,5 @@
 :root {
-  --odd-color-navy: #17324D;
+  --odd-color-neutral-dark: #3B3B3B;
   --odd-color-green: #0B5D3B;
   --odd-color-green-dark: #08452C;
   --odd-color-background: #FAFAF8;
@@ -12,7 +12,7 @@
   --odd-color-link-visited: #5E2A84;
   --odd-color-error: #8F1D18;
   --odd-color-warning: #7A4F00;
-  --odd-color-info: #17324D;
+  --odd-color-info: #3B3B3B;
   --odd-radius: 0.75rem;
   --odd-space-1: 0.25rem;
   --odd-space-2: 0.5rem;
@@ -61,7 +61,7 @@ a:visited {
 }
 
 h1, h2, h3, h4 {
-  color: var(--odd-color-navy);
+  color: var(--odd-color-neutral-dark);
   line-height: 1.2;
 }
 

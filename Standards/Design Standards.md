@@ -20,11 +20,11 @@ Rules:
 - Use color consistently across projects.
 - Never rely on color alone.
 - Use green as the primary brand accent.
-- Do not use blue as a primary interface color.
-- Do not use blue and green together as the primary visual distinction between neighboring interface elements, navigation states, buttons, cards, banners, or important content areas.
+- Do not use blue or navy as interface colors.
+- Do not use blue or navy for interface elements, navigation states, buttons, cards, banners, or important content areas.
 - Passing a contrast checker is required, but it is not enough. Color choices must also be practical for users with common color vision differences.
 - Pair color with text, underline, border, icon shape, spacing, font weight, or label text when color communicates meaning or state.
-- Primary navigation must not inherit the global link color if doing so creates a blue/green visual system.
+- Primary navigation must not inherit browser-default blue link styling.
 - Current page styling must be visually clear and programmatically exposed, such as with `aria-current="page"`.
 - Avoid low contrast placeholder text.
 - Avoid text on patterned or busy backgrounds.

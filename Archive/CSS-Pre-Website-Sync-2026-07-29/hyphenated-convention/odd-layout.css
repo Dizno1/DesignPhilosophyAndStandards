@@ -18,7 +18,7 @@
 }
 
 .odd-site-header {
-  background: var(--odd-color-navy);
+  background: var(--odd-color-neutral-dark);
   color: var(--odd-color-surface);
   padding-block: var(--odd-space-4);
 }

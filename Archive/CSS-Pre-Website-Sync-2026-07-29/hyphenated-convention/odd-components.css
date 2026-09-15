@@ -25,8 +25,8 @@
 
 .odd-button-secondary {
   background: var(--odd-color-surface);
-  border-color: var(--odd-color-navy);
-  color: var(--odd-color-navy);
+  border-color: var(--odd-color-neutral-dark);
+  color: var(--odd-color-neutral-dark);
 }
 
 .odd-button-danger {
@@ -95,7 +95,7 @@ label {
 }
 
 .odd-table th {
-  background: var(--odd-color-navy);
+  background: var(--odd-color-neutral-dark);
   color: var(--odd-color-surface);
 }
 

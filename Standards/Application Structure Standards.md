@@ -10,7 +10,7 @@ Every application should include:
 
 - A clear page title using the page name first and the site or application name second.
 - Exactly one H1 on each page.
-- Consistent landmark regions.
+- A sparse, consistent landmark model: normally Banner, Primary navigation, Main, and Footer, with additional landmarks only for important interactive or functional destinations that benefit from direct region navigation.
 - A skip link or equivalent direct path to the main content.
 - Predictable navigation.
 - Clear status messages.

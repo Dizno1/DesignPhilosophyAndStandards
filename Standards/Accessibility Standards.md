@@ -19,7 +19,7 @@ Targets:
 - Text over images is avoided unless a solid or reliably contrasting overlay is used.
 - Color is never the only method used to communicate state, status, meaning, or required action.
 - A passing mathematical contrast ratio is required, but it does not automatically make a color choice acceptable.
-- Color combinations that are difficult for common color vision differences, especially blue/green pairings, must be avoided in interface components.
+- Color combinations that are difficult for common color vision differences must be avoided in interface components. Blue and navy are not approved interface colors.
 
 ## Reflow and zoom
 
@@ -56,7 +56,7 @@ Requirements:
 - Every page has exactly one H1.
 - Headings must describe the structure of the page.
 - Duplicate heading labels are avoided unless the repetition has a clear purpose.
-- Landmarks are used consistently.
+- Landmarks are used consistently and sparingly. Standard pages normally expose Banner, Primary navigation, Main, and Footer; additional landmarks are reserved for important interactive or functional destinations such as carousels and media players. See `Landmark Navigation Standards.md`.
 - Controls have clear accessible names.
 - Status messages are announced only when useful.
 - Focus changes only when the user action makes the change expected and helpful.
@@ -87,6 +87,7 @@ Error messages must not assume technical knowledge.
 Every release should be tested with:
 
 - Automated accessibility checks.
+- Landmark and heading structure, including real screen reader region navigation.
 - Keyboard only.
 - JAWS.
 - NVDA.

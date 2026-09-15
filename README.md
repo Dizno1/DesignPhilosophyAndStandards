@@ -112,3 +112,7 @@ This update treats the live, tested website as the source of truth and synchroni
 - Both previous CSS variants and the previous carousel component are preserved at `Archive/CSS-Pre-Website-Sync-2026-07-29/`, not deleted.
 
 This repository is not fully synchronized until the flagged follow-up items above (pattern docs still using the old `.odd-*` classes; the carousel button-vs-link discrepancy) are resolved.
+
+## Landmark navigation standard
+
+Open Door Design now defines a sparse landmark model for screen reader efficiency. Standard pages normally expose Banner, Primary navigation, Main, and Footer. Ordinary content sections use headings rather than named regions. Additional landmarks are reserved for important interactive or functional objects that users should be able to reach directly, including carousels and media players. See `Standards/Landmark Navigation Standards.md`.

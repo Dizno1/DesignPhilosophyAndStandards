@@ -10,13 +10,14 @@ Navigation must be consistent across Open Door Design projects. Users should not
 
 ## Required page structure
 
-Every full page should include these landmarks where applicable:
+Every full page should include a skip link where repeated navigation exists. The standard page landmark model is intentionally sparse:
 
-- Skip link
 - Header or banner
 - Primary navigation
 - Main content
 - Footer
+
+Ordinary content sections inside Main are organized with headings, not additional named regions. Extra landmarks are reserved for distinct interactive or functional objects that users benefit from reaching directly, such as carousels, video players, audio players, and comparable application components. See `../Standards/Landmark Navigation Standards.md`.
 
 ## Skip link
 
@@ -38,8 +39,8 @@ Primary navigation must be treated as a structural system, not as ordinary body 
 
 Rules:
 
-- Do not style primary navigation with blue links.
-- Do not allow primary navigation to inherit a global link color if that creates blue navigation inside a green brand system.
+- Do not style navigation with blue links.
+- Do not allow navigation to inherit browser-default blue link styling.
 - Use high-contrast dark neutral text for default navigation links unless a specific approved pattern is documented.
 - Use Open Door Green for current page treatment, hover treatment, or brand emphasis.
 - Current page treatment must not rely on color alone. Use `aria-current="page"` and a visible change such as background, border, underline, font weight, or shape.

@@ -1,6 +1,6 @@
 # Phase 1 Design System Reference (from the tested website)
 
-Brought in from the live OpenDoorDesign website repository (`docs/Open-Door-Design-Phase-1-Design-System.md`) on July 29, 2026, during the CSS synchronization documented in `Components/CSS/README.md`. This is the specific, numeric reference that the general principles in `Design Standards.md` are built on - `Design Standards.md` already states the blue/green guardrail and the contrast philosophy in prose; this document is the measured implementation behind it.
+Brought in from the live OpenDoorDesign website repository (`docs/Open-Door-Design-Phase-1-Design-System.md`) on July 29, 2026, during the CSS synchronization documented in `Components/CSS/README.md`. This is the specific, numeric reference that the general principles in `Design Standards.md` are built on - `Design Standards.md` states the no-blue rule and the contrast philosophy in prose; this document is the measured implementation behind it.
 
 ---
 
@@ -31,21 +31,19 @@ This folder establishes the first shared CSS foundation for Open Door Design pro
 The core palette was selected to exceed minimum contrast targets:
 
 - Body text `#111111` on background `#F7FBF8`: approximately 18:1.
-- Heading `#102A43` on background `#F7FBF8`: approximately 14:1.
-- Link `#004B8D` on background `#F7FBF8`: approximately 8.4:1.
+- Heading `#111111` on background `#F7FBF8`: approximately 18:1.
+- Link `#0B5D3B` on background `#F7FBF8`: approximately 7.6:1.
 - Visited link `#5A2A82` on background `#F7FBF8`: approximately 9.6:1.
 - White text on primary green `#0B5D3B`: approximately 8:1.
-- White text on deep navy `#17324D`: approximately 13:1.
+- Charcoal text `#3B3B3B` on background `#F7FBF8`: approximately 10.7:1.
 
-## Color pairing guardrail
+## No-blue rule
 
-Open Door Design does not use blue and green together as the primary visual distinction between neighboring interface elements, navigation states, buttons, cards, banners, or important content areas.
+Blue and navy are not part of the Open Door Design interface system. Approved projects must not use them for headings, links, navigation, buttons, cards, banners, state indicators, backgrounds, borders, gradients, or decorative accents.
 
-Passing a contrast checker is required, but it is not enough. Color choices must also be practical for users with common color vision differences and for sighted users who experience visual strain from competing color families.
+Color choices must remain practical for users with common color vision differences and for sighted users who experience visual strain. When color communicates state, category, emphasis, or navigation, the design must also provide a non-color cue such as text, underline, border, icon shape, spacing, font weight, or label text.
 
-When color communicates state, category, emphasis, or navigation, the design must also provide a non-color cue such as text, underline, border, icon shape, spacing, font weight, or label text.
-
-The primary navigation uses text color, font weight, background, border, and underline behavior instead of blue links placed near green branding. Site banners use one color family rather than a blue-to-green gradient.
+Primary navigation uses neutral text, green current-page treatment, font weight, background, border, and underline behavior. Site banners use the green and neutral palette rather than mixed color-family gradients.
 
 ## Implementation status (as of the source document, website repository)
 
