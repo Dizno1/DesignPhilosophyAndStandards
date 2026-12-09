@@ -46,3 +46,7 @@ Rules:
 - Do not remove focus outlines without replacing them with a stronger visible focus indicator.
 - Respect reduced motion preferences.
 - Support forced colors where practical.
+
+## Development lifecycle
+
+[Development and Release Standards](Development%20and%20Release%20Standards.md) and the [Build Review Checklist](../Templates/Build%20Review%20Checklist.md) govern implementation, reuse, verification and delivery.

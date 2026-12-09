@@ -44,3 +44,7 @@ Examples:
 ## Be concise
 
 A useful announcement says enough, then stops.
+
+## Media and long-running processing
+
+Do not duplicate native slider announcements or announce continuous playback ticks. Provide on-demand status and time. Use a persistent polite status for meaningful processing stages, restrained elapsed-time updates, completion and failure. Provide cancellation when supported. Keep focus stable and avoid competing with source audio. Do not invent percentages when progress is unknown.

@@ -41,3 +41,7 @@ Many screen readers use letter keys for quick navigation. Applications should no
 - Using undocumented shortcuts.
 - Creating shortcuts that conflict with assistive technology.
 - Changing shortcut meanings between applications.
+
+## Application-wide conventions (December 2026)
+
+Follow [Undo and Redo](Undo%20and%20Redo.md) and [Media Playback and Measurement](Media%20Playback%20and%20Measurement.md). Use manual-activation ARIA tabs for browser workspaces when appropriate: arrow keys move among tabs, Enter or Space activates, Tab enters the panel. Preserve each workspace selection. Ctrl+Page Up/Down may be appropriate in native Windows applications but conflicts with browser tab navigation. Test shortcuts with virtual cursor on and off; provide ordinary controls and a way to disable or remap character shortcuts where WCAG 2.1.4 requires it.

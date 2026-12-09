@@ -156,3 +156,17 @@ Not resolved by this phase, and not safe to treat as done:
 - The carousel CSS documents controls as links (for JAWS Browse Mode); the actual live markup uses buttons. Which one is the intended standard going forward hasn't been decided.
 
 Next recommended phase: resolve those two items, then this repository is genuinely ready to be used as the design authority for other projects (e.g. VoiceOfOpenDoor).
+
+## December 2026 - Development governance
+
+Status: documented; application adoption and verification pending.
+
+- Adopt the build review checklist and standards revision tracking across projects.
+- Consolidate authoring playback into UniversalMediaController; retain public playback defaults and test consumers.
+- Evaluate existing complex authoring dialogs against the workspace standard.
+- Resolve the July CSS/example and carousel semantics issues listed above.
+- Audit existing applications against the full accessibility and design standards, including non-screen-reader access.
+- Synchronize the historical Word overview if a current Word edition is needed.
+- Evaluate targeted transcription quality before adding specialized recognition technology.
+
+This governance work is independent of the Accessible Training Studio 100-hour development target.

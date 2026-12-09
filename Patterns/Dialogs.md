@@ -79,3 +79,7 @@ Poor:
 - Using a dialog for routine messages.
 - Creating a visual dialog without dialog semantics.
 - Announcing the same dialog text multiple times.
+
+## Existing authoring environments
+
+Full-screen authoring dialogs in existing applications are a documented architectural review item, not a general exception to the rule against long forms and multi-step dialogs. Prefer dedicated workspaces for sustained authoring. Until migration, preserve tested focus containment, explicit close/cancel, safe Escape, working edits and return focus. Test nested help dialogs independently; do not close the parent when dismissing help.

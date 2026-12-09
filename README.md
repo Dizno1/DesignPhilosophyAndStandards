@@ -116,3 +116,15 @@ This repository is not fully synchronized until the flagged follow-up items abov
 ## Landmark navigation standard
 
 Open Door Design now defines a sparse landmark model for screen reader efficiency. Standard pages normally expose Banner, Primary navigation, Main, and Footer. Ordinary content sections use headings rather than named regions. Additional landmarks are reserved for important interactive or functional objects that users should be able to reach directly, including carousels and media players. See `Standards/Landmark Navigation Standards.md`.
+
+## December 9, 2026 - Development governance update
+
+Start every development session with [Development and Release Standards](Standards/Development%20and%20Release%20Standards.md). Use the [Build Review Checklist](Templates/Build%20Review%20Checklist.md) for each delivery and consult the [Component Registry](Components/Component%20Registry.md) before implementing shared functionality.
+
+New interaction standards:
+
+- [Undo and Redo](Patterns/Undo%20and%20Redo.md)
+- [Media Playback and Measurement](Patterns/Media%20Playback%20and%20Measurement.md)
+- [Timed Text Authoring](Patterns/Timed%20Text%20Authoring.md)
+
+These apply across Open Door Design. They do not establish that existing applications already conform. See Roadmap.md for unresolved migration and verification work.
