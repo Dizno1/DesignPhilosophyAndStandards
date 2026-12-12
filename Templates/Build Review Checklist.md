@@ -39,3 +39,5 @@ Copy into the application build record. Complete each applicable item with Pass,
 - Verify archive contents and exact delivered filename; preserve the user's active Git repository.
 - Document changes, actual tests, known limitations and next user test or decision.
 - Release decision: development test build or approved release; unresolved issues and follow-up.
+
+- Alternate-action buttons expose the next action without toggle state; confirmed transitions announce once, genuine toggles retain stable names and correct pressed states, and focus and feedback preferences are preserved.

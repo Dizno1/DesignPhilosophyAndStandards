@@ -17,3 +17,5 @@ Audio description must fit its selected standard narration window; extended desc
 ## Evidence and reuse status
 
 CourseBuilder Builds 29-35 and 49-50 provide tested interaction examples, not a fully consolidated component. The standalone UniversalMediaController is the intended canonical playback implementation after authoring integration and regression testing. Until then record the exact source and known differences; do not represent independent implementations as a shared library.
+
+Playback action buttons follow [Buttons](Buttons.md): Play/Pause uses a changing action name without a pressed state, with concise confirmed Playing, Paused and completion feedback. Preserve focus and suppress duplicate feedback at edited boundaries.

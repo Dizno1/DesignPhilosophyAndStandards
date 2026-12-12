@@ -170,3 +170,7 @@ Status: documented; application adoption and verification pending.
 - Evaluate targeted transcription quality before adding specialized recognition technology.
 
 This governance work is independent of the Accessible Training Studio 100-hour development target.
+
+## Action and toggle semantics audit
+
+Audit all applications and shared components against Patterns/Buttons.md. The existing website video reference uses aria-checked on its dynamically named Play/Pause button; correct and test that separately before reuse. UniversalMediaController source was not supplied for this review; audit it before consolidation. Do not claim these implementations conform yet.

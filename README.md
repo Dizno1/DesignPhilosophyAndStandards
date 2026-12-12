@@ -128,3 +128,7 @@ New interaction standards:
 - [Timed Text Authoring](Patterns/Timed%20Text%20Authoring.md)
 
 These apply across Open Door Design. They do not establish that existing applications already conform. See Roadmap.md for unresolved migration and verification work.
+
+## December 11, 2026 - Action and toggle semantics
+
+See [Buttons](Patterns/Buttons.md) for the organization-wide action button, toggle button and confirmed status feedback requirements. Initial application remediation is AccessibleScreenCapture Pro Beta 27; verification pending.
